@@ -1,0 +1,1 @@
+function e(e){return e>=999?0:99}function t(e){return Math.min(10,e)}function n(e){return e.product.stock===0?`out-of-stock`:e.quantity>e.product.stock?`over-stock`:null}export{n,t as r,e as t};

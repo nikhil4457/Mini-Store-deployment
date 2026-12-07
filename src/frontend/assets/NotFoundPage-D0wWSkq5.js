@@ -1,0 +1,1 @@
+import{Q as e,S as t,lt as n}from"./index-Bm4o0vVi.js";import{t as r}from"./EmptyState-DZtJtjnH.js";var i=n();function a(){return(0,i.jsx)(r,{title:`404: page not found`,description:`The page you're looking for doesn't exist or has moved.`,action:(0,i.jsx)(t,{asChild:!0,children:(0,i.jsx)(e,{to:`/`,children:`Back to home`})})})}export{a as default};
