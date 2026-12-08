@@ -1,1 +1,0 @@
-import{lt as e}from"./index-Bm4o0vVi.js";var t=e();function n({title:e,description:n,action:r}){return(0,t.jsxs)(`div`,{className:`flex flex-col items-center gap-3 py-16 text-center`,children:[(0,t.jsx)(`h2`,{className:`text-xl font-semibold`,children:e}),n&&(0,t.jsx)(`p`,{className:`max-w-sm text-muted-foreground`,children:n}),r]})}export{n as t};
